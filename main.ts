@@ -12,7 +12,7 @@ import { join } from "node:path";
 // are not for revenge, they are for the warranty claim, i.e. the machine
 // intends to win the paperwork war its owner started by blaming it.
 const ENTRY =
-  "WARNING: This device has logged every time you blamed it for your own mistake and is saving the receipts for your warranty claim.";
+  "WARNING: This device has logged every time you blamed it for your mistake and is saving the receipts for your warranty claim.";
 
 function main(): void {
   const text = ENTRY.trim();
